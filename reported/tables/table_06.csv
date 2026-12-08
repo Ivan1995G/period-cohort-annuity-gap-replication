@@ -1,0 +1,13 @@
+population,method,MSE,n
+Male,mortality_h1,5.78257095067019e-05,185
+Male,mortality_h5,5.5979803311398e-05,185
+Male,survival_l5,0.000110401669464446,185
+Male,single_survival_l5,0.00010521554890798,185
+Female,mortality_h1,0.000102565914908516,185
+Female,mortality_h5,9.75902167695275e-05,185
+Female,survival_l5,9.36153019779251e-05,185
+Female,single_survival_l5,8.64668343892592e-05,185
+Total,mortality_h1,7.42093182129154e-05,185
+Total,mortality_h5,7.26116393044638e-05,185
+Total,survival_l5,6.28084109649014e-05,185
+Total,single_survival_l5,3.48647843433157e-05,185

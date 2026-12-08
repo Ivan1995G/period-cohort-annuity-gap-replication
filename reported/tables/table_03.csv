@@ -1,0 +1,10 @@
+population,method,MSE
+Male,Shapley,6.47413087371051e-05
+Male,Performance,6.90418594913376e-05
+Male,Equal,7.01972460670832e-05
+Female,Shapley,5.4818887016335e-05
+Female,Performance,6.12722169280128e-05
+Female,Equal,6.83390689304539e-05
+Total,Shapley,5.22817272915399e-05
+Total,Performance,5.79431576065817e-05
+Total,Equal,6.40223009241892e-05

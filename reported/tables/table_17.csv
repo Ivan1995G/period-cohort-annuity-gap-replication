@@ -1,0 +1,16 @@
+scenario,maturity,zero_rate
+eiopa_spot_no_VA,1,-0.00421
+eiopa_spot_no_VA,5,-0.00229
+eiopa_spot_no_VA,10,0.00113
+eiopa_spot_no_VA,20,0.005
+eiopa_spot_no_VA,30,0.01201
+eiopa_spot_no_VA_down,1,-0.00421
+eiopa_spot_no_VA_down,5,-0.00229
+eiopa_spot_no_VA_down,10,0.00078
+eiopa_spot_no_VA_down,20,0.00355
+eiopa_spot_no_VA_down,30,0.00868
+eiopa_spot_no_VA_up,1,0.00579
+eiopa_spot_no_VA_up,5,0.00771
+eiopa_spot_no_VA_up,10,0.01113
+eiopa_spot_no_VA_up,20,0.015
+eiopa_spot_no_VA_up,30,0.02201

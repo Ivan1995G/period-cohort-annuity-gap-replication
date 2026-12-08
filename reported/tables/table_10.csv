@@ -1,0 +1,7 @@
+population,scenario,mean_rel_gap_pct
+Male,flat_3pct,4.06417081567777
+Male,eiopa_spot_no_VA,4.96041447121768
+Female,flat_3pct,3.49699949320346
+Female,eiopa_spot_no_VA,4.25331182943696
+Total,flat_3pct,3.90243974868719
+Total,eiopa_spot_no_VA,4.75710153209454
